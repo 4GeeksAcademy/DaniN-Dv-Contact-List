@@ -1,0 +1,58 @@
+.contacts-img {
+    width: 9rem;
+    height: 8rem;
+    border-radius: 100%;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    margin-left: 1rem;
+}
+.contacts-contact {
+    border: 1px solid rgb(212, 212, 212);
+}
+
+.contacts-name {
+    font-size: 1.5rem;
+    margin-top: 0.5rem;
+}
+.fa-phone {
+    padding-right: 0.8rem;
+    padding-top: 0.3rem;
+}
+.fa-location-dot {
+    padding-right: 0.8rem;
+    padding-top: 0.3rem;
+}
+.fa-envelope {
+    padding-right: 0.8rem;
+    padding-top: 0.3rem;
+}
+
+.contacts-address{
+    display: flex;
+    color: grey;
+}
+.contacts-phone{
+    display: flex;
+    color: grey;
+}
+.contacts-email {
+    overflow: hidden;
+    display: flex;
+    color: grey;
+}
+
+.contacts-edit-delete {
+    margin-top: 0.8rem ;
+    margin-right: 3rem;
+}
+.fa-trash{
+    cursor: pointer;
+}
+a {
+    all: unset;
+    cursor: pointer;
+}
+
+
+
+
